@@ -1,0 +1,150 @@
+[
+  {
+    "id": "github:OAI/OpenAPI-Specification/examples/v3.0/petstore.yaml",
+    "source_url": "https://raw.githubusercontent.com/OAI/OpenAPI-Specification/main/examples/v3.0/petstore.yaml",
+    "title": "Petstore",
+    "oas_version": "3.0.0",
+    "latest_version": "1.0.0",
+    "paths_count": 2,
+    "description": "A sample API that uses a petstore as an example to demonstrate features in the OpenAPI specification",
+    "servers": [
+      "https://petstore.swagger.io/v2"
+    ],
+    "tags": [
+      "pets"
+    ],
+    "content_hash": "a7e6c4ce88d647d8",
+    "fetched_at": "2026-05-19T08:57:43.3473344Z",
+    "status": "active",
+    "history": [
+      {
+        "version": "1.0.0",
+        "hash": "a7e6c4ce88d647d8",
+        "paths_delta": 2,
+        "recorded_at": "2026-05-12T08:57:43.3473344Z"
+      }
+    ]
+  },
+  {
+    "id": "github:OAI/OpenAPI-Specification/examples/v2.0/yaml/petstore.yaml",
+    "source_url": "https://raw.githubusercontent.com/OAI/OpenAPI-Specification/main/examples/v2.0/yaml/petstore.yaml",
+    "title": "Swagger Petstore",
+    "oas_version": "2.0",
+    "latest_version": "1.0.0",
+    "paths_count": 12,
+    "description": "A sample API that uses a petstore as an example to demonstrate features in the swagger-2.0 specification",
+    "servers": [],
+    "tags": [
+      "pet",
+      "store",
+      "user"
+    ],
+    "content_hash": "733f5e51e737b1aa",
+    "fetched_at": "2026-05-19T08:57:43.3473344Z",
+    "status": "active",
+    "history": [
+      {
+        "version": "1.0.0",
+        "hash": "733f5e51e737b1aa",
+        "paths_delta": 12,
+        "recorded_at": "2026-05-12T08:57:43.3473344Z"
+      }
+    ]
+  },
+  {
+    "id": "github:microsoftgraph/msgraph-metadata/openapi/v1.0/openapi.yaml",
+    "source_url": "https://raw.githubusercontent.com/microsoftgraph/msgraph-metadata/master/openapi/v1.0/openapi.yaml",
+    "title": "Microsoft Graph",
+    "oas_version": "3.0.1",
+    "latest_version": "v1.0",
+    "paths_count": 11,
+    "description": "Microsoft Graph REST API v1.0",
+    "servers": [
+      "https://graph.microsoft.com/v1.0"
+    ],
+    "tags": [
+      "users",
+      "groups",
+      "applications",
+      "calendar",
+      "mail",
+      "drive"
+    ],
+    "content_hash": "1e3c4057639839c7",
+    "fetched_at": "2026-05-19T08:57:43.3473344Z",
+    "status": "active",
+    "history": [
+      {
+        "version": "v1.0",
+        "hash": "1e3c4057639839c7",
+        "paths_delta": 11,
+        "recorded_at": "2026-05-12T08:57:43.3473344Z"
+      },
+      {
+        "version": "v1.0",
+        "hash": "525cf92de8276738",
+        "paths_delta": 2,
+        "recorded_at": "2026-05-16T08:57:43.3473344Z"
+      }
+    ]
+  },
+  {
+    "id": "github:nasa/api-docs/openapi.yaml",
+    "source_url": "https://raw.githubusercontent.com/nasa/api-docs/main/openapi.yaml",
+    "title": "NASA Open APIs",
+    "oas_version": "3.0.0",
+    "latest_version": "1.0.0",
+    "paths_count": 12,
+    "description": "Access to NASA data, imagery, and other resources including APOD, Mars Rover photos, and Near Earth Objects.",
+    "servers": [
+      "https://api.nasa.gov"
+    ],
+    "tags": [
+      "APOD",
+      "NeoWs",
+      "DONKI",
+      "Earth",
+      "MarsRover"
+    ],
+    "content_hash": "32ddcd955d8f4bdf",
+    "fetched_at": "2026-05-19T08:57:43.3473344Z",
+    "status": "active",
+    "history": [
+      {
+        "version": "1.0.0",
+        "hash": "32ddcd955d8f4bdf",
+        "paths_delta": 12,
+        "recorded_at": "2026-05-12T08:57:43.3473344Z"
+      }
+    ]
+  },
+  {
+    "id": "github:openweathermap/openweathermap-openapi/openweathermap.yaml",
+    "source_url": "https://raw.githubusercontent.com/nicholasgasior/openweathermap-openapi/main/openweathermap.yaml",
+    "title": "OpenWeatherMap API",
+    "oas_version": "3.0.0",
+    "latest_version": "2.5.0",
+    "paths_count": 10,
+    "description": "Get the current weather, daily forecast for 16 days, and 3-hourly forecast 5 days for your city.",
+    "servers": [
+      "https://api.openweathermap.org/data/2.5"
+    ],
+    "tags": [
+      "Current Weather",
+      "Forecast",
+      "Air Pollution",
+      "Geocoding"
+    ],
+    "content_hash": "9323dd1ce8f8369b",
+    "fetched_at": "2026-05-19T08:57:43.3473344Z",
+    "status": "active",
+    "history": [
+      {
+        "version": "2.5.0",
+        "hash": "9323dd1ce8f8369b",
+        "paths_delta": 10,
+        "recorded_at": "2026-05-12T08:57:43.3473344Z"
+      }
+    ]
+  }
+]
